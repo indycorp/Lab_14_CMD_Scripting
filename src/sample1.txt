@@ -1,0 +1,3 @@
+The quick brown fox jumps over the lazy dog.
+Java makes scripting easy once you know the command line.
+This is the first sample file for Lab 14.

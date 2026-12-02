@@ -1,0 +1,3 @@
+Cybersecurity starts with understanding how software works.
+Every script you write is a tool you can reuse.
+Automation saves time and reduces mistakes.

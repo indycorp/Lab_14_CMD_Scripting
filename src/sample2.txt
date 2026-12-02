@@ -1,0 +1,4 @@
+Programming is the art of telling a computer what to do.
+Practice every day and the concepts will start to click.
+Compile, run, test, and repeat until it works.
+Good code is readable code.
